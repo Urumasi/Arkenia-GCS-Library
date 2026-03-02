@@ -1,0 +1,431 @@
+{
+	"version": 5,
+	"id": "BS-f22p5q4PMy2Oqc",
+	"traits": [
+		{
+			"id": "T200TNC2Hglcwk4A1",
+			"name": "Demon",
+			"reference": "ARK22",
+			"ancestry": "Human",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "tUBQSFsmzNdo5IN9I",
+					"name": "Demon Bonuses",
+					"base_points": 20,
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Knife"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Hidden Lore"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Fast-Talk"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Theology"
+							},
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "will",
+							"amount": 1
+						}
+					],
+					"calc": {
+						"points": 20
+					}
+				},
+				{
+					"id": "tzpFXFArNJVQ_TyMa",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tpnv8EEpAS6Er2pwK"
+					},
+					"name": "Magery",
+					"reference": "B66,ARK22",
+					"local_notes": "Inverted",
+					"tags": [
+						"Advantage",
+						"Mental",
+						"Supernatural"
+					],
+					"userdesc": "Casting spells rolls for wild magic",
+					"modifiers": [
+						{
+							"id": "miceBS2P5M8og2Stl",
+							"name": "Dance",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mx7s_RwF3MXdBDkHd",
+							"name": "Dark-Aspected",
+							"cost_adj": "-50%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mcpMHg5HPq4GK2zY2",
+							"name": "Day-Aspected",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mhK2MRdQ3D3yqMHSN",
+							"name": "Musical",
+							"cost_adj": "-50%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "m6tHy_Z0J7O2nPlS2",
+							"name": "Night-Aspected",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mKXHNhAsilogu6pHF",
+							"name": "One College",
+							"local_notes": "@College@",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mNKXYcVEEyc4KoBtL",
+							"name": "Solitary",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "m_FdN1HvURCnG2zRW",
+							"name": "Song",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						}
+					],
+					"base_points": 5,
+					"points_per_level": 10,
+					"features": [
+						{
+							"type": "spell_bonus",
+							"match": "all_colleges",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "thaumatology"
+							},
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": 15,
+						"current_level": 1
+					}
+				},
+				{
+					"id": "ts_K9BGtlDbIfqsz9",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tMMQWflrKUPOkyIF9"
+					},
+					"name": "Charisma",
+					"reference": "B41",
+					"tags": [
+						"Advantage",
+						"Mental"
+					],
+					"points_per_level": 5,
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "fortune-telling"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "leadership"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "panhandling"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "public speaking"
+							},
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "reaction_bonus",
+							"situation": "from sapient being with whom you actively interact (converse, lecture, etc.)",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "reaction_bonus",
+							"situation": "to Influence rolls",
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": 5,
+						"current_level": 1
+					}
+				},
+				{
+					"id": "tVLpLowhJ11ghvP4P",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Arkenia/Arkenia Traits.adq",
+						"id": "tWgeg-wA-8F9bx6dM"
+					},
+					"name": "Spellcasting Talent",
+					"reference": "ARK15",
+					"local_notes": "Illusion, Mind control, Necromancy",
+					"tags": [
+						"Advantage"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tGzS0Nle22vO9raiN",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tSSmnBdJ1f7mFMRL5"
+					},
+					"name": "Social Stigma (Demon)",
+					"reference": "B155",
+					"reference_highlight": "Social Stigma",
+					"tags": [
+						"Disadvantage",
+						"Social"
+					],
+					"modifiers": [
+						{
+							"id": "mmDbNxJcz_bk0H8y0",
+							"name": "Obvious from your appearance, dress or manner",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from anyone who sees you",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mUPDsRmVK2SaTwP9t",
+							"name": "Obvious from your speech",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from anyone who hears you speak",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mmQHHvBvlW4WzFdfg",
+							"name": "Easily learned by anyone who cares to check up on you",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from anyone who cares to check up on you",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						},
+						{
+							"id": "mmNw1Hf7ROAsIFAEy",
+							"name": "Public Denouncement",
+							"use_level_from_trait": true,
+							"features": [
+								{
+									"type": "reaction_bonus",
+									"situation": "from everryone you meet",
+									"amount": -1,
+									"per_level": true
+								}
+							],
+							"disabled": true
+						}
+					],
+					"points_per_level": -5,
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": -5,
+						"current_level": 1
+					}
+				},
+				{
+					"id": "t2i247g8bD-bAV3oX",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "thFGMVGT0QnExHCMW"
+					},
+					"name": "Secret (True Nature)",
+					"reference": "B152",
+					"reference_highlight": "Secret",
+					"tags": [
+						"Disadvantage",
+						"Social"
+					],
+					"modifiers": [
+						{
+							"id": "mGA7aOXZONWV9lxhZ",
+							"name": "Serious Embarrassment",
+							"reference": "B152",
+							"cost_adj": "-5"
+						},
+						{
+							"id": "mVoQUpCdSddf3yYZH",
+							"name": "Utter Rejection",
+							"reference": "B152",
+							"cost_adj": "-10",
+							"disabled": true
+						},
+						{
+							"id": "mlufurXUQ73oYmFWI",
+							"name": "Imprisonment",
+							"reference": "B152",
+							"cost_adj": "-20",
+							"disabled": true
+						},
+						{
+							"id": "mTnvL4BZWuCwUZjsw",
+							"name": "Possible Death",
+							"reference": "B152",
+							"cost_adj": "-30",
+							"disabled": true
+						}
+					],
+					"calc": {
+						"points": -5
+					}
+				}
+			],
+			"calc": {
+				"points": 30
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "sixeM23LTHvsRlDp9",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sl4przyjEyVwBXGxS"
+			},
+			"name": "Area Knowledge",
+			"reference": "B176",
+			"local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 6+; and a general understanding of the economic and political situation",
+			"tags": [
+				"Everyman",
+				"Knowledge"
+			],
+			"specialization": "@Large Nation@",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": "Geography",
+					"specialization": "@Region@",
+					"modifier": -3
+				}
+			]
+		}
+	]
+}

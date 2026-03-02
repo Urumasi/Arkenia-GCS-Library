@@ -1,0 +1,21 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "emlCPZ-6zoJuPygW6",
+			"description": "Water (0.5L)",
+			"tags": [
+				"Material"
+			],
+			"base_weight": "1lb",
+			"quantity": 1,
+			"equipped": true,
+			"calc": {
+				"value": 0,
+				"extended_value": 0,
+				"weight": "1 lb",
+				"extended_weight": "1 lb"
+			}
+		}
+	]
+}

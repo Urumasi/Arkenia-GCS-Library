@@ -1,0 +1,403 @@
+{
+	"version": 5,
+	"id": "BcjVoEosxhXUQk83A",
+	"traits": [
+		{
+			"id": "ToU0w1vVFcNg7_kCr",
+			"name": "High Elf",
+			"reference": "ARK15",
+			"reference_highlight": "Vysokí Elfi",
+			"ancestry": "Elf",
+			"container_type": "ancestry",
+			"children": [
+				{
+					"id": "t1VlLqrp9Zj0GzgiN",
+					"name": "High Elf Bonuses",
+					"base_points": 26,
+					"features": [
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Saber"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Rapier"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Smallsword"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Force Sword"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Broadsword"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Staff"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "History"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Diplomacy"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Ritual Magic"
+							},
+							"amount": 1
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "Thaumatology"
+							},
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "iq",
+							"amount": 1
+						},
+						{
+							"type": "attribute_bonus",
+							"attribute": "fp",
+							"amount": 1
+						}
+					],
+					"calc": {
+						"points": 26
+					}
+				},
+				{
+					"id": "tQBFXPhpOdGg_MfMf",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tpnv8EEpAS6Er2pwK"
+					},
+					"name": "Magery",
+					"reference": "B66",
+					"tags": [
+						"Advantage",
+						"Mental",
+						"Supernatural"
+					],
+					"modifiers": [
+						{
+							"id": "mr02-xQX8TVYEuw5G",
+							"name": "Dance",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "msUDW9DrIc0UiqPjR",
+							"name": "Dark-Aspected",
+							"cost_adj": "-50%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mCU1KdFY2g_Rw-iE6",
+							"name": "Day-Aspected",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mty4aWjj6UKtbA6GC",
+							"name": "Musical",
+							"cost_adj": "-50%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mqbcN9OXFcJG7UGTY",
+							"name": "Night-Aspected",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mJwQIFiqadVCoLpJY",
+							"name": "One College",
+							"local_notes": "@College@",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mDUWoluI_Lc755ZCP",
+							"name": "Solitary",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						},
+						{
+							"id": "mgL0zg7m2tS_3QMCK",
+							"name": "Song",
+							"cost_adj": "-40%",
+							"affects": "levels_only",
+							"disabled": true
+						}
+					],
+					"base_points": 5,
+					"points_per_level": 10,
+					"features": [
+						{
+							"type": "spell_bonus",
+							"match": "all_colleges",
+							"amount": 1,
+							"per_level": true
+						},
+						{
+							"type": "skill_bonus",
+							"selection_type": "skills_with_name",
+							"name": {
+								"compare": "is",
+								"qualifier": "thaumatology"
+							},
+							"amount": 1,
+							"per_level": true
+						}
+					],
+					"can_level": true,
+					"levels": 1,
+					"calc": {
+						"points": 15,
+						"current_level": 1
+					}
+				},
+				{
+					"id": "ty1Yct6aqvJuoVXrL",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Arkenia/Arkenia Traits.adq",
+						"id": "tLOCbpRMWjh3YdTR1"
+					},
+					"name": "Mana Affinity",
+					"reference": "ARK15",
+					"tags": [
+						"Advantage"
+					],
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tjIQJv62C3Z4TIdTA",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Arkenia/Arkenia Traits.adq",
+						"id": "tWgeg-wA-8F9bx6dM"
+					},
+					"name": "Spellcasting Talent",
+					"local_notes": "Light, Protection, Arcane",
+					"calc": {
+						"points": 0
+					}
+				},
+				{
+					"id": "tWsPYtmqCWuHYzFFF",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "tkvBzkhf0YNP2cF5j"
+					},
+					"name": "Proud",
+					"reference": "B164",
+					"tags": [
+						"Mental",
+						"Quirk"
+					],
+					"base_points": -1,
+					"features": [
+						{
+							"type": "reaction_bonus",
+							"situation": "to orders, insults, or social slights",
+							"amount": -1
+						}
+					],
+					"calc": {
+						"points": -1
+					}
+				},
+				{
+					"id": "thwZfSivWt42b2VJc",
+					"source": {
+						"library": "richardwilkes/gcs_master_library",
+						"path": "Basic Set/Basic Set Traits.adq",
+						"id": "t1HUGl4o498iCyvrw"
+					},
+					"name": "Duty (Sacred Tree)",
+					"reference": "B133",
+					"reference_highlight": "Duty",
+					"tags": [
+						"Disadvantage",
+						"Social"
+					],
+					"modifiers": [
+						{
+							"id": "Mmq-XJMqroiG32b3R",
+							"name": "Frequency",
+							"children": [
+								{
+									"id": "musIGRrH4CNEeDzBn",
+									"name": "Quite rarely",
+									"local_notes": "6-",
+									"cost_adj": "-2",
+									"disabled": true
+								},
+								{
+									"id": "muRZhwuwtqOG8lVkj",
+									"name": "Fairly often",
+									"local_notes": "9-",
+									"cost_adj": "-5"
+								},
+								{
+									"id": "m6Phht8CBWfu24YH7",
+									"name": "Quite often",
+									"local_notes": "12-",
+									"cost_adj": "-10",
+									"disabled": true
+								},
+								{
+									"id": "mMAq5-Fh1LLORrTXx",
+									"name": "Almost all the time",
+									"local_notes": "15- or always on duty",
+									"cost_adj": "-15",
+									"disabled": true
+								}
+							]
+						},
+						{
+							"id": "mQn0yjSFI4wa26yGG",
+							"name": "Extremely Hazardous",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mQoCP3p4IF-kxZAiW",
+							"name": "Involuntary",
+							"cost_adj": "-5",
+							"disabled": true
+						},
+						{
+							"id": "mh8vkaQ8JDhjDjATy",
+							"name": "Nonhazardous",
+							"cost_adj": "5",
+							"disabled": true
+						}
+					],
+					"calc": {
+						"points": -5
+					}
+				},
+				{
+					"id": "tIddWfWoIvCYR78Ve",
+					"source": {
+						"library": "/gcs_user_library",
+						"path": "Arkenia/Arkenia Traits.adq",
+						"id": "tWFNJlonBGVwKjY6d"
+					},
+					"name": "Sense of Moral Superiority",
+					"reference": "ARK15",
+					"tags": [
+						"Disadvantage"
+					],
+					"base_points": -5,
+					"calc": {
+						"points": -5
+					}
+				}
+			],
+			"calc": {
+				"points": 30
+			}
+		}
+	],
+	"skills": [
+		{
+			"id": "skH6HoSou8ZA27Hhj",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Skills.skl",
+				"id": "sl4przyjEyVwBXGxS"
+			},
+			"name": "Area Knowledge",
+			"reference": "B176",
+			"local_notes": "Location of its major cities and important sites; awareness of its major customs, ethnic groups, and languages (but not necessarily expertise); names of folk of Status 6+; and a general understanding of the economic and political situation",
+			"tags": [
+				"Everyman",
+				"Knowledge"
+			],
+			"specialization": "Kaelan Island",
+			"difficulty": "iq/e",
+			"defaults": [
+				{
+					"type": "skill",
+					"name": "Geography",
+					"specialization": "Kaelan Island",
+					"modifier": -3
+				}
+			]
+		}
+	]
+}

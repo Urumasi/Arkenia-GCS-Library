@@ -1,0 +1,190 @@
+{
+	"version": 5,
+	"rows": [
+		{
+			"id": "t-Z2IsZ1uiAQh689R",
+			"name": "Traditionalist Culture",
+			"reference": "ARK11",
+			"tags": [
+				"Disadvantage"
+			],
+			"base_points": -5,
+			"calc": {
+				"points": -5
+			}
+		},
+		{
+			"id": "tbviKY_G3t0eQHzk5",
+			"name": "Light Sensitivity",
+			"reference": "ARK12",
+			"tags": [
+				"Disadvantage"
+			],
+			"base_points": -5,
+			"calc": {
+				"points": -5
+			}
+		},
+		{
+			"id": "tLOCbpRMWjh3YdTR1",
+			"name": "Mana Affinity",
+			"reference": "ARK15",
+			"tags": [
+				"Advantage"
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tWgeg-wA-8F9bx6dM",
+			"name": "Spellcasting Talent",
+			"reference": "ARK15",
+			"local_notes": "@Talent@",
+			"tags": [
+				"Advantage"
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tuFmPv6GDcUTNh8gZ",
+			"name": "Isolationist",
+			"reference": "ARK16",
+			"tags": [
+				"Disadvantage"
+			],
+			"base_points": -5,
+			"calc": {
+				"points": -5
+			}
+		},
+		{
+			"id": "tMRQxoL9Ts821NxFG",
+			"name": "Better Stealth",
+			"reference": "ARK17",
+			"local_notes": "@Condition@",
+			"tags": [
+				"Advantage"
+			],
+			"calc": {
+				"points": 0
+			}
+		},
+		{
+			"id": "tWFNJlonBGVwKjY6d",
+			"name": "Sense of Moral Superiority",
+			"reference": "ARK15",
+			"tags": [
+				"Disadvantage"
+			],
+			"base_points": -5,
+			"calc": {
+				"points": -5
+			}
+		},
+		{
+			"id": "tYW1QJy8RUiQg_Er3",
+			"source": {
+				"library": "richardwilkes/gcs_master_library",
+				"path": "Basic Set/Basic Set Traits.adq",
+				"id": "tpnv8EEpAS6Er2pwK"
+			},
+			"name": "Magery",
+			"reference": "B66,ARK22",
+			"local_notes": "Inverted",
+			"tags": [
+				"Advantage",
+				"Mental",
+				"Supernatural"
+			],
+			"userdesc": "Casting spells rolls for wild magic",
+			"modifiers": [
+				{
+					"id": "mn7o5v_cOIMTpEVKn",
+					"name": "Dance",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mGyhe_2YuspauJDKM",
+					"name": "Dark-Aspected",
+					"cost_adj": "-50%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m1J4EXo_97cBFtfkD",
+					"name": "Day-Aspected",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mNG73mBs2Sm0n6RUb",
+					"name": "Musical",
+					"cost_adj": "-50%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m2zehiazChmKbL0fX",
+					"name": "Night-Aspected",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m2mLnKCWrhuebSgkN",
+					"name": "One College",
+					"local_notes": "@College@",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "m-1zYY8RYgujRN6RZ",
+					"name": "Solitary",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				},
+				{
+					"id": "mrkQboGIEeHdsYsay",
+					"name": "Song",
+					"cost_adj": "-40%",
+					"affects": "levels_only",
+					"disabled": true
+				}
+			],
+			"base_points": 5,
+			"points_per_level": 10,
+			"features": [
+				{
+					"type": "spell_bonus",
+					"match": "all_colleges",
+					"amount": 1,
+					"per_level": true
+				},
+				{
+					"type": "skill_bonus",
+					"selection_type": "skills_with_name",
+					"name": {
+						"compare": "is",
+						"qualifier": "thaumatology"
+					},
+					"amount": 1,
+					"per_level": true
+				}
+			],
+			"can_level": true,
+			"levels": 1,
+			"calc": {
+				"points": 15,
+				"current_level": 1
+			}
+		}
+	]
+}
